@@ -1,0 +1,13 @@
+targetX=480
+targetY=450
+targetRadius=40
+targetMoving=0
+targetMoveSpeed=0
+barrierExists=0
+barrierX=0
+barrierY=0
+barrierW=0
+barrierH=0
+barrierMoving=0
+barrierMoveSpeed=0
+gravity -620
